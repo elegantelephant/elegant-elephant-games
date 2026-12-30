@@ -1,6 +1,6 @@
 # Privacy Policy for Celebrate The Date
 
-**Effective date:** November 24, 2026
+**Effective date:** December 30, 2026
 
 Celebrate The Date ("the app") is built to keep the personal information you enter — your dates, names, and notes — private, on your device, and out of our hands. This policy explains, plainly, what that means, and discloses the small amount of anonymous usage information we do collect, the advertising shown in the app, and the optional in-app purchases available.
 
@@ -44,7 +44,7 @@ When you use the app, you may enter dates and descriptions related to yourself a
 
 ## Data Sharing
 
-We do not sell your data. We do not share the anonymous usage analytics described above except as needed to operate and measure the app (for example, with an analytics service provider acting on our behalf). Google AdMob, which serves ads in the app, operates under Google's own separate privacy policy and may collect its own data for ad delivery and measurement, independent of anything we collect. Purchase processing is handled by Google Play under its own separate privacy policy, as described above.
+We do not sell your data. We do not share the anonymous usage analytics described above except as needed to operate and measure the app (for example, with an analytics service provider acting on our behalf). Google AdMob, which serves ads in the app, operates under Google's own separate privacy policy and may collect its own data for ad delivery and measurement, independent of anything we collect. Purchase processing is handled by Google Play under its own separate privacy policy, as described above. Google AdMob receives the device information described under Advertising in order to show ads.
 
 ## Data Storage & Security
 
@@ -57,6 +57,14 @@ Celebrate The Date does not knowingly collect any personal information from chil
 ## Your Control Over Your Data
 
 Your entries remain entirely in your control: you can delete individual entries, clear all app data, or uninstall the app at any time, which permanently removes all locally stored information from your device. Uninstalling the app also stops any further anonymous usage analytics from being sent, since that identifier is tied to the installation itself.
+
+## Your ad choices
+
+If you're in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent before any ads load, using Google's consent form. You can change your choice at any time in Settings → Ad privacy choices. If you decline, Google may still show non-personalised ads, which rely on general context rather than a profile of you.
+
+## US state privacy rights
+
+Some US states treat showing personalised ads as "selling" or "sharing" personal information. We don't sell the information you enter in the app. But allowing Google to personalise ads may count as sharing under these laws. Where your state gives you the right to opt out, the option appears in Settings → Ad privacy choices.
 
 ## Changes to This Policy
 
