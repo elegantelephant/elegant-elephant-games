@@ -44,7 +44,7 @@ When you use the app, you may enter dates and descriptions related to yourself a
 
 ## Data Sharing
 
-We do not sell your data. We do not share the anonymous usage analytics described above except as needed to operate and measure the app (for example, with an analytics service provider acting on our behalf). Google AdMob, which serves ads in the app, operates under Google's own separate privacy policy and may collect its own data for ad delivery and measurement, independent of anything we collect. Purchase processing is handled by Google Play under its own separate privacy policy, as described above. Google AdMob receives the device information described under Advertising in order to show ads.
+We do not sell the information you enter in the app. We do not share the anonymous usage analytics described above except as needed to operate and measure the app (for example, with an analytics service provider acting on our behalf). Google AdMob, which serves ads in the app, receives the device information described under Advertising in order to show and measure ads, and handles it under Google's own separate privacy policy. Where personalised ads may count as "sharing" under US state privacy laws, see "US state privacy rights" below. Purchase processing is handled by Google Play under its own separate privacy policy, as described above.
 
 ## Data Storage & Security
 
